@@ -1,6 +1,6 @@
 <!--
 SPDX-FileCopyrightText: 2026 kennethcho
-SPDX-License-Identifier: MPL-2.0
+SPDX-License-Identifier: LicenseRef-ArcPL-1.0
 -->
 
 # License and provenance boundaries
@@ -17,13 +17,13 @@ preserved.
 ## Independently authored code
 
 New code authored for Theoria, and clean-room replacements independently implemented from
-documented behavior, may use MPL 2.0 after provenance review. A replacement must not copy the
+documented behavior, may use ArcPL-1.0 after provenance review. A replacement must not copy the
 upstream implementation, structure, comments, or other expressive details merely to change its
 license.
 
 ## Third-party and generated material
 
-The following remain under their original terms and are excluded from the project MPL-2.0 set:
+The following remain under their original terms and are excluded from the project ArcPL-1.0 set:
 
 - vendored codec headers and native libraries, including libheif, libraw, libjpeg, libpng, zlib,
   and libtiff;

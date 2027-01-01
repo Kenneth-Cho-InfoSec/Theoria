@@ -8,7 +8,7 @@ photos and videos. It is built with Kotlin, Jetpack Compose, and Android’s mod
 The name comes from the Greek *theōria*: contemplation or beholding. The app is intended to make
 viewing and managing a personal media library feel calm, capable, and local-first.
 
-![License](https://img.shields.io/github/license/Kenneth-Cho-InfoSec/Theoria?color=%23247EE0)
+![License](https://img.shields.io/badge/license-ArcPL--1.0-informational)
 ![Status](https://img.shields.io/badge/status-beta-orange)
 
 ## Current status
@@ -72,16 +72,16 @@ their certificate separately.
 
 Theoria contains code from multiple provenance categories:
 
-- Project-owned new code and independently authored additions are licensed under the [Mozilla
-  Public License 2.0](LICENSE-MPL) where marked with `SPDX-License-Identifier: MPL-2.0`.
-- Inherited upstream code remains under the [Apache License 2.0](LICENSE) where marked with
-  `SPDX-License-Identifier: Apache-2.0`.
+- Project-owned new code and independently authored additions are licensed under the [Arcturus
+  Public License v1.0](LICENSE) (`ArcPL-1.0`).
+- Inherited upstream code remains under the [Apache License 2.0](LICENSE-APACHE) where marked with
+  `SPDX-License-Identifier: Apache-2.0`, and retains its attribution and notices.
 - Third-party libraries, vendored codec sources, generated files, model assets, and other bundled
   material retain their original licenses and notices.
 
 Apache-origin code is not relicensed merely because it has been modified. A replacement may be
-marked MPL 2.0 only after it has been independently implemented and its provenance reviewed.
-See [`LICENSE-EXCLUSIONS.md`](LICENSE-EXCLUSIONS.md) for the detailed boundaries and exclusions.
+marked ArcPL-1.0 only after it has been independently implemented and its provenance reviewed.
+See [`LICENSE-EXCLUSIONS.md`](LICENSE-EXCLUSIONS.md) for the detailed provenance boundaries and exclusions.
 
 ## Contributing
 
